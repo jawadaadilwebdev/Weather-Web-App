@@ -1,7 +1,7 @@
 const apiKey = "&appid=4b4d0ad9ad8ea0bdc9cf5c3f5c2da543";
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather?";
 const apiUnit = "&units=metric";
-const defaultCity = "q=peshawar";
+const defaultCity = "q=islamabad";
 
 let userCity = document.querySelector(".search input");
 let searchBtn = document.querySelector(".search button");
